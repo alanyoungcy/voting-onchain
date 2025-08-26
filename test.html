@@ -1,0 +1,1691 @@
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Destiny Elements | Sign In</title>
+    <script src="https://res.gemcoder.com/js/reload.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.bootcdn.net/ajax/libs/echarts/5.4.3/echarts.min.js"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#4A6F5D',
+              secondary: '#E8C2A2',
+              wood: '#8B5A2B',
+              fire: '#E67E22',
+              earth: '#A0522D',
+              metal: '#708090',
+              water: '#3498DB',
+              neutral: '#F5F5DC',
+              dark: '#3E4A3D'
+            },
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+              serif: ['Merriweather', 'Georgia', 'serif']
+            }
+          }
+        }
+      };
+    </script>
+    <style type="text/tailwindcss">
+      @layer utilities {
+          .content-auto {
+              content-visibility: auto;
+          }
+          .text-shadow {
+              text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+          }
+          .bg-texture {
+              background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%239C92AC' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+          }
+          .transition-custom {
+              transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+          }
+      }
+    </style>
+  </head>
+  <body class="bg-neutral bg-texture text-dark font-sans antialiased">
+    <!-- Header Navigation -->
+    <header
+      class="fixed w-full bg-white/90 backdrop-blur-sm shadow-sm z-50 transition-custom"
+    >
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16 md:h-20">
+          <!-- Logo -->
+          <div class="flex items-center">
+            <a class="flex items-center" href="javascript:void(0);">
+              <i class="fas fa-leaf text-primary text-2xl mr-2"> </i>
+              <span class="text-xl font-serif font-bold text-primary">
+                Destiny Elements
+              </span>
+            </a>
+          </div>
+          <!-- Desktop Navigation -->
+          <nav class="hidden md:flex space-x-8">
+            <a
+              class="text-dark hover:text-primary transition-custom font-medium"
+              href="javascript:void(0);"
+            >
+              Home
+            </a>
+            <a
+              class="text-dark hover:text-primary transition-custom font-medium"
+              href="javascript:void(0);"
+            >
+              BaZi Calculator
+            </a>
+            <a
+              class="text-dark hover:text-primary transition-custom font-medium"
+              href="javascript:void(0);"
+            >
+              Jewelry
+            </a>
+            <a
+              class="text-dark hover:text-primary transition-custom font-medium"
+              href="javascript:void(0);"
+            >
+              Blog
+            </a>
+            <a
+              class="text-dark hover:text-primary transition-custom font-medium"
+              href="javascript:void(0);"
+            >
+              Consultation
+            </a>
+          </nav>
+          <!-- User Actions -->
+          <div class="flex items-center space-x-4">
+            <a
+              class="hidden sm:inline-flex items-center px-4 py-2 border border-primary text-primary hover:bg-primary hover:text-white rounded-md transition-custom"
+              href="javascript:void(0);"
+            >
+              Sign In
+            </a>
+            <a
+              class="inline-flex items-center px-4 py-2 bg-primary text-white rounded-md hover:bg-primary/90 transition-custom shadow-sm"
+              href="javascript:void(0);"
+            >
+              Join Now
+            </a>
+            <!-- Share Button -->
+            <button
+              class="inline-flex items-center justify-center p-2 rounded-md text-dark hover:text-primary hover:bg-neutral/50 focus:outline-none"
+              id="share-button"
+            >
+              <i class="fas fa-share-alt text-xl"> </i>
+            </button>
+            <!-- Mobile Menu Button -->
+            <button
+              class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-dark hover:text-primary hover:bg-neutral/50 focus:outline-none"
+              id="mobile-menu-button"
+            >
+              <i class="fas fa-bars text-xl"> </i>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Mobile Navigation -->
+      <div class="hidden md:hidden bg-white shadow-md" id="mobile-menu">
+        <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+          <a
+            class="block px-3 py-2 rounded-md text-base font-medium text-dark hover:bg-primary hover:text-white"
+            href="javascript:void(0);"
+          >
+            Home
+          </a>
+          <a
+            class="block px-3 py-2 rounded-md text-base font-medium text-dark hover:bg-primary hover:text-white"
+            href="javascript:void(0);"
+          >
+            BaZi Calculator
+          </a>
+          <a
+            class="block px-3 py-2 rounded-md text-base font-medium text-dark hover:bg-primary hover:text-white"
+            href="javascript:void(0);"
+          >
+            Jewelry
+          </a>
+          <a
+            class="block px-3 py-2 rounded-md text-base font-medium text-dark hover:bg-primary hover:text-white"
+            href="javascript:void(0);"
+          >
+            Blog
+          </a>
+          <a
+            class="block px-3 py-2 rounded-md text-base font-medium text-dark hover:bg-primary hover:text-white"
+            href="javascript:void(0);"
+          >
+            Consultation
+          </a>
+          <a
+            class="block px-3 py-2 rounded-md text-base font-medium text-dark hover:bg-primary hover:text-white"
+            href="javascript:void(0);"
+          >
+            Sign In
+          </a>
+        </div>
+      </div>
+    </header>
+    <!-- Hero Section -->
+    <section
+      class="pt-24 md:pt-32 pb-16 md:pb-24 bg-gradient-to-br from-neutral via-neutral/80 to-white relative overflow-hidden"
+    >
+      <div
+        class="absolute top-0 left-0 w-full h-full bg-[url(&quot;data:image/svg+xml,%3Csvg width=\&quot;60\&quot; height=\&quot;60\&quot; viewBox=\&quot;0 0 60 60\&quot; xmlns=\&quot;http://www.w3.org/2000/svg\&quot;%3E%3Cg fill=\&quot;none\&quot; fill-rule=\&quot;evenodd\&quot;%3E%3Cg fill=\&quot;%239C92AC\&quot; fill-opacity=\&quot;0.05\&quot;%3E%3Cpath d=\&quot;M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\&quot;/%3E%3C/g%3E%3C/g%3E%3C/svg%3E&quot;)] opacity-50"
+      ></div>
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row items-center">
+          <div class="md:w-1/2 mb-10 md:mb-0">
+            <h1
+              class="text-[clamp(2rem,5vw,3.5rem)] font-serif font-bold text-dark leading-tight mb-4"
+            >
+              Discover Your
+              <span class="text-primary"> Elemental Destiny </span>
+            </h1>
+            <p class="text-lg text-gray-600 mb-8 max-w-lg">
+              Ancient Chinese wisdom meets modern technology. Unlock your BaZi
+              chart and find balance through the five elements.
+            </p>
+            <div
+              class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4"
+            >
+              <a
+                class="inline-flex items-center justify-center px-6 py-3 bg-primary text-white rounded-md hover:bg-primary/90 transition-custom shadow-md text-lg font-medium"
+                href="#calculator"
+              >
+                Calculate Your BaZi
+                <i class="fas fa-arrow-right ml-2"> </i>
+              </a>
+              <a
+                class="inline-flex items-center justify-center px-6 py-3 border border-primary text-primary rounded-md hover:bg-primary/5 transition-custom text-lg font-medium"
+                href="javascript:void(0);"
+              >
+                Learn More
+              </a>
+            </div>
+            <!-- Trust Indicators -->
+            <div class="mt-12 flex items-center space-x-6">
+              <div class="flex -space-x-2">
+                <img
+                  alt="User"
+                  class="inline-block h-8 w-8 rounded-full ring-2 ring-white"
+                  src="https://design.gemcoder.com/staticResource/echoAiSystemImages/4b1c60bfb0b45168e9ad4fbdc4fb2044.png"
+                />
+                <img
+                  alt="User"
+                  class="inline-block h-8 w-8 rounded-full ring-2 ring-white"
+                  src="https://design.gemcoder.com/staticResource/echoAiSystemImages/4b1c60bfb0b45168e9ad4fbdc4fb2044.png"
+                />
+                <img
+                  alt="User"
+                  class="inline-block h-8 w-8 rounded-full ring-2 ring-white"
+                  src="https://design.gemcoder.com/staticResource/echoAiSystemImages/4b1c60bfb0b45168e9ad4fbdc4fb2044.png"
+                />
+                <span
+                  class="inline-flex items-center justify-center h-8 w-8 rounded-full bg-neutral text-primary text-xs font-medium ring-2 ring-white"
+                >
+                  5k+
+                </span>
+              </div>
+              <div>
+                <div class="flex items-center">
+                  <i class="fas fa-star text-yellow-400"> </i>
+                  <i class="fas fa-star text-yellow-400"> </i>
+                  <i class="fas fa-star text-yellow-400"> </i>
+                  <i class="fas fa-star text-yellow-400"> </i>
+                  <i class="fas fa-star-half-alt text-yellow-400"> </i>
+                  <span class="ml-1 text-sm font-medium"> 4.8/5 </span>
+                </div>
+                <p class="text-xs text-gray-500">From 2,000+ happy users</p>
+              </div>
+            </div>
+          </div>
+          <div class="md:w-1/2 relative">
+            <div
+              class="relative z-10 rounded-lg overflow-hidden shadow-2xl transform transition-transform hover:scale-[1.02] duration-500"
+            >
+              <img
+                alt="Five Elements"
+                class="w-full h-auto object-cover"
+                src="https://design.gemcoder.com/staticResource/echoAiSystemImages/f4667295a1697f4b5dd247bc82c0246a.png"
+              />
+              <!-- Element Icons Overlay -->
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent flex items-end"
+              >
+                <div class="p-6 w-full">
+                  <div class="grid grid-cols-5 gap-2">
+                    <div
+                      class="bg-white/90 rounded-full p-3 flex flex-col items-center"
+                    >
+                      <i class="fas fa-tree text-wood text-xl"> </i>
+                      <span class="text-xs mt-1 text-wood font-medium">
+                        Wood
+                      </span>
+                    </div>
+                    <div
+                      class="bg-white/90 rounded-full p-3 flex flex-col items-center"
+                    >
+                      <i class="fas fa-fire text-fire text-xl"> </i>
+                      <span class="text-xs mt-1 text-fire font-medium">
+                        Fire
+                      </span>
+                    </div>
+                    <div
+                      class="bg-white/90 rounded-full p-3 flex flex-col items-center"
+                    >
+                      <i class="fas fa-mountain text-earth text-xl"> </i>
+                      <span class="text-xs mt-1 text-earth font-medium">
+                        Earth
+                      </span>
+                    </div>
+                    <div
+                      class="bg-white/90 rounded-full p-3 flex flex-col items-center"
+                    >
+                      <i class="fas fa-cube text-metal text-xl"> </i>
+                      <span class="text-xs mt-1 text-metal font-medium">
+                        Metal
+                      </span>
+                    </div>
+                    <div
+                      class="bg-white/90 rounded-full p-3 flex flex-col items-center"
+                    >
+                      <i class="fas fa-tint text-water text-xl"> </i>
+                      <span class="text-xs mt-1 text-water font-medium">
+                        Water
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Decorative Elements -->
+            <div
+              class="absolute -top-6 -right-6 w-24 h-24 bg-secondary/30 rounded-full blur-xl"
+            ></div>
+            <div
+              class="absolute -bottom-10 -left-10 w-32 h-32 bg-primary/20 rounded-full blur-xl"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Features Section -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2
+            class="text-[clamp(1.5rem,3vw,2.5rem)] font-serif font-bold text-dark mb-4"
+          >
+            Discover Your Elemental Journey
+          </h2>
+          <p class="text-lg text-gray-600">
+            Our platform combines ancient Chinese metaphysics with modern
+            technology to help you find balance and harmony in life.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Feature 1 -->
+          <div
+            class="bg-gradient-to-br from-wood/5 to-neutral/50 rounded-xl p-6 shadow-sm hover:shadow-md transition-custom border border-wood/10"
+          >
+            <div
+              class="w-14 h-14 bg-wood/10 rounded-lg flex items-center justify-center mb-4"
+            >
+              <i class="fas fa-calculator text-wood text-2xl"> </i>
+            </div>
+            <h3 class="text-xl font-bold text-dark mb-2">BaZi Calculation</h3>
+            <p class="text-gray-600 mb-4">
+              Enter your birth details to generate your personalized BaZi chart
+              with easy-to-understand elemental analysis.
+            </p>
+            <a
+              class="inline-flex items-center text-primary font-medium hover:text-primary/80 transition-custom"
+              href="javascript:void(0);"
+            >
+              Calculate Now
+              <i class="fas fa-arrow-right ml-2 text-sm"> </i>
+            </a>
+          </div>
+          <!-- Feature 2 -->
+          <div
+            class="bg-gradient-to-br from-primary/5 to-neutral/50 rounded-xl p-6 shadow-sm hover:shadow-md transition-custom border border-primary/10"
+          >
+            <div
+              class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-4"
+            >
+              <i class="fas fa-gem text-primary text-2xl"> </i>
+            </div>
+            <h3 class="text-xl font-bold text-dark mb-2">Elemental Jewelry</h3>
+            <p class="text-gray-600 mb-4">
+              Discover personalized jewelry recommendations based on your BaZi
+              chart to balance your elemental energies.
+            </p>
+            <a
+              class="inline-flex items-center text-primary font-medium hover:text-primary/80 transition-custom"
+              href="javascript:void(0);"
+            >
+              Shop Collection
+              <i class="fas fa-arrow-right ml-2 text-sm"> </i>
+            </a>
+          </div>
+          <!-- Feature 3 -->
+          <div
+            class="bg-gradient-to-br from-water/5 to-neutral/50 rounded-xl p-6 shadow-sm hover:shadow-md transition-custom border border-water/10"
+          >
+            <div
+              class="w-14 h-14 bg-water/10 rounded-lg flex items-center justify-center mb-4"
+            >
+              <i class="fas fa-user-graduate text-water text-2xl"> </i>
+            </div>
+            <h3 class="text-xl font-bold text-dark mb-2">
+              Expert Consultation
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Connect with our certified BaZi consultants for personalized
+              guidance and in-depth analysis of your chart.
+            </p>
+            <a
+              class="inline-flex items-center text-primary font-medium hover:text-primary/80 transition-custom"
+              href="javascript:void(0);"
+            >
+              Book Session
+              <i class="fas fa-arrow-right ml-2 text-sm"> </i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BaZi Calculator Section -->
+    <section
+      class="py-20 bg-gradient-to-b from-white to-neutral/30"
+      id="calculator"
+    >
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <h2
+            class="text-[clamp(1.5rem,3vw,2.5rem)] font-serif font-bold text-dark mb-4"
+          >
+            Calculate Your BaZi
+          </h2>
+          <p class="text-lg text-gray-600">
+            Discover your elemental composition by entering your birth
+            information below
+          </p>
+        </div>
+        <div
+          class="max-w-4xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden"
+        >
+          <div class="grid grid-cols-1 lg:grid-cols-2">
+            <!-- Calculator Form -->
+            <div class="p-8 lg:p-10">
+              <form class="space-y-6" id="bazi-calculator-form">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <div>
+                    <label
+                      class="block text-sm font-medium text-gray-700 mb-1"
+                      for="full-name"
+                    >
+                      Full Name
+                    </label>
+                    <div class="relative">
+                      <span
+                        class="absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400"
+                      >
+                        <i class="fas fa-user"> </i>
+                      </span>
+                      <input
+                        class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-md focus:ring-primary focus:border-primary transition-custom"
+                        id="full-name"
+                        name="full-name"
+                        placeholder="Your name"
+                        type="text"
+                      />
+                    </div>
+                  </div>
+                  <div>
+                    <label
+                      class="block text-sm font-medium text-gray-700 mb-1"
+                      for="gender"
+                    >
+                      Gender
+                    </label>
+                    <div class="relative">
+                      <span
+                        class="absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400"
+                      >
+                        <i class="fas fa-venus-mars"> </i>
+                      </span>
+                      <select
+                        class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-md focus:ring-primary focus:border-primary transition-custom appearance-none bg-white"
+                        id="gender"
+                        name="gender"
+                      >
+                        <option hidden value>Select gender</option>
+                        <option value>Select gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Other</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div>
+                    <label
+                      class="block text-sm font-medium text-gray-700 mb-1"
+                      for="birth-date"
+                    >
+                      Date of Birth
+                    </label>
+                    <div class="relative">
+                      <span
+                        class="absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400"
+                      >
+                        <i class="fas fa-calendar-alt"> </i>
+                      </span>
+                      <input
+                        class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-md focus:ring-primary focus:border-primary transition-custom"
+                        id="birth-date"
+                        name="birth-date"
+                        type="date"
+                      />
+                    </div>
+                  </div>
+                  <div>
+                    <label
+                      class="block text-sm font-medium text-gray-700 mb-1"
+                      for="birth-time"
+                    >
+                      Time of Birth
+                    </label>
+                    <div class="relative">
+                      <span
+                        class="absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400"
+                      >
+                        <i class="fas fa-clock"> </i>
+                      </span>
+                      <input
+                        class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-md focus:ring-primary focus:border-primary transition-custom"
+                        id="birth-time"
+                        name="birth-time"
+                        type="time"
+                      />
+                    </div>
+                    <p class="mt-1 text-xs text-gray-500">
+                      Accurate time helps generate a more precise reading
+                    </p>
+                  </div>
+                  <div>
+                    <label
+                      class="block text-sm font-medium text-gray-700 mb-1"
+                      for="birth-place"
+                    >
+                      Place of Birth
+                    </label>
+                    <div class="relative">
+                      <span
+                        class="absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400"
+                      >
+                        <i class="fas fa-map-marker-alt"> </i>
+                      </span>
+                      <input
+                        class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-md focus:ring-primary focus:border-primary transition-custom"
+                        id="birth-place"
+                        name="birth-place"
+                        placeholder="City, Country"
+                        type="text"
+                      />
+                    </div>
+                  </div>
+                  <div class="pt-2">
+                    <button
+                      class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-custom"
+                      type="submit"
+                    >
+                      Generate My BaZi Chart
+                    </button>
+                  </div>
+                  <div class="text-center text-xs text-gray-500 pt-4">
+                    <p>
+                      By clicking "Generate My BaZi Chart", you agree to our
+                      <a
+                        class="text-primary hover:underline"
+                        href="javascript:void(0);"
+                      >
+                        Terms of Service
+                      </a>
+                      and
+                      <a
+                        class="text-primary hover:underline"
+                        href="javascript:void(0);"
+                      >
+                        Privacy Policy
+                      </a>
+                    </p>
+                  </div>
+                </div>
+                <!-- Calculator Preview -->
+                <div
+                  class="bg-primary/5 p-8 lg:p-10 flex flex-col justify-between"
+                >
+                  <div>
+                    <h3 class="text-xl font-bold text-dark mb-6">
+                      What You'll Discover
+                    </h3>
+                    <div class="space-y-4 mb-8">
+                      <div class="flex items-start">
+                        <div
+                          class="flex-shrink-0 w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-sm"
+                        >
+                          <i class="fas fa-chart-pie text-primary"> </i>
+                        </div>
+                        <div class="ml-3">
+                          <h4 class="text-sm font-medium text-dark">
+                            Elemental Composition
+                          </h4>
+                          <p class="text-xs text-gray-600">
+                            See the balance of Wood, Fire, Earth, Metal, and
+                            Water in your chart
+                          </p>
+                        </div>
+                      </div>
+                      <div class="flex items-start">
+                        <div
+                          class="flex-shrink-0 w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-sm"
+                        >
+                          <i class="fas fa-star text-primary"> </i>
+                        </div>
+                        <div class="ml-3">
+                          <h4 class="text-sm font-medium text-dark">
+                            Strengths & Challenges
+                          </h4>
+                          <p class="text-xs text-gray-600">
+                            Identify your natural strengths and areas that may
+                            need balance
+                          </p>
+                        </div>
+                      </div>
+                      <div class="flex items-start">
+                        <div
+                          class="flex-shrink-0 w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-sm"
+                        >
+                          <i class="fas fa-lightbulb text-primary"> </i>
+                        </div>
+                        <div class="ml-3">
+                          <h4 class="text-sm font-medium text-dark">
+                            Personalized Recommendations
+                          </h4>
+                          <p class="text-xs text-gray-600">
+                            Receive guidance on balancing your elemental
+                            energies
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="bg-white rounded-lg p-4 shadow-sm">
+                      <h4
+                        class="text-sm font-medium text-dark mb-3 flex items-center"
+                      >
+                        <i class="fas fa-info-circle text-primary mr-2"> </i>
+                        BaZi Reading Sample
+                      </h4>
+                      <!-- Element Balance Preview -->
+                      <div class="mb-4">
+                        <div class="flex justify-between text-xs mb-1">
+                          <span class="text-gray-600"> Wood </span>
+                          <span class="font-medium"> Strong </span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                          <div
+                            class="bg-wood h-2 rounded-full"
+                            style="width: 85%"
+                          ></div>
+                        </div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="flex justify-between text-xs mb-1">
+                          <span class="text-gray-600"> Fire </span>
+                          <span class="font-medium"> Balanced </span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                          <div
+                            class="bg-fire h-2 rounded-full"
+                            style="width: 50%"
+                          ></div>
+                        </div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="flex justify-between text-xs mb-1">
+                          <span class="text-gray-600"> Earth </span>
+                          <span class="font-medium"> Weak </span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                          <div
+                            class="bg-earth h-2 rounded-full"
+                            style="width: 25%"
+                          ></div>
+                        </div>
+                      </div>
+                      <div class="text-xs text-primary mt-3">
+                        <i class="fas fa-lightbulb mr-1"> </i>
+                        <span class="font-medium"> Recommendation: </span>
+                        Consider earth element jewelry to balance your chart
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mt-8 pt-6 border-t border-gray-200">
+                    <div
+                      class="flex items-center justify-center space-x-2 text-sm text-gray-600"
+                    >
+                      <i class="fas fa-lock"> </i>
+                      <span> Your information is secure and private </span>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+        <!-- Jewelry Recommendations Section -->
+        <section class="py-20 bg-white">
+          <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+              class="flex flex-col md:flex-row md:items-end justify-between mb-12"
+            >
+              <div>
+                <h2
+                  class="text-[clamp(1.5rem,3vw,2.5rem)] font-serif font-bold text-dark mb-4"
+                >
+                  Elemental Jewelry
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl">
+                  Enhance and balance your elemental energies with our
+                  handcrafted jewelry, designed based on traditional Chinese
+                  metaphysics principles.
+                </p>
+              </div>
+              <div class="mt-6 md:mt-0">
+                <a
+                  class="inline-flex items-center text-primary font-medium hover:text-primary/80 transition-custom"
+                  href="javascript:void(0);"
+                >
+                  View All Collections
+                  <i class="fas fa-arrow-right ml-2 text-sm"> </i>
+                </a>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              <!-- Jewelry Item 1 -->
+              <div class="group">
+                <div class="relative overflow-hidden rounded-lg mb-4">
+                  <img
+                    alt="Wood Element Bracelet"
+                    class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105"
+                    src="https://design.gemcoder.com/staticResource/echoAiSystemImages/79cd6b8b7d25da86756520a3b3473ecd.png"
+                  />
+                  <div
+                    class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-custom flex items-center justify-center opacity-0 group-hover:opacity-100"
+                  >
+                    <button
+                      class="bg-white text-primary rounded-full p-3 transform translate-y-4 group-hover:translate-y-0 transition-transform"
+                    >
+                      <i class="fas fa-eye"> </i>
+                    </button>
+                  </div>
+                  <div class="absolute top-3 left-3">
+                    <span
+                      class="bg-wood/90 text-white text-xs font-bold px-2.5 py-1 rounded"
+                    >
+                      Wood
+                    </span>
+                  </div>
+                </div>
+                <h3 class="text-lg font-medium text-dark mb-1">
+                  Bamboo Harmony Bracelet
+                  <i class="fas fa-leaf text-wood text-sm ml-1"> </i>
+                </h3>
+                <p class="text-gray-500 text-sm mb-2">
+                  Handcrafted wooden bracelet with jade accent
+                </p>
+                <div class="flex items-center justify-between">
+                  <span class="text-primary font-bold"> $89.00 </span>
+                  <button
+                    class="bg-primary/10 hover:bg-primary/20 text-primary p-2 rounded-full transition-custom"
+                  >
+                    <i class="fas fa-shopping-cart"> </i>
+                  </button>
+                </div>
+              </div>
+              <!-- Jewelry Item 2 -->
+              <div class="group">
+                <div class="relative overflow-hidden rounded-lg mb-4">
+                  <img
+                    alt="Fire Element Necklace"
+                    class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105"
+                    src="https://design.gemcoder.com/staticResource/echoAiSystemImages/3a838d9f8d152d643eef3c54a57516b4.png"
+                  />
+                  <div
+                    class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-custom flex items-center justify-center opacity-0 group-hover:opacity-100"
+                  >
+                    <button
+                      class="bg-white text-primary rounded-full p-3 transform translate-y-4 group-hover:translate-y-0 transition-transform"
+                    >
+                      <i class="fas fa-eye"> </i>
+                    </button>
+                  </div>
+                  <div class="absolute top-3 left-3">
+                    <span
+                      class="bg-fire/90 text-white text-xs font-bold px-2.5 py-1 rounded"
+                    >
+                      Fire
+                    </span>
+                  </div>
+                </div>
+                <h3 class="text-lg font-medium text-dark mb-1">
+                  Crimson Flame Pendant
+                  <i class="fas fa-fire text-fire text-sm ml-1"> </i>
+                </h3>
+                <p class="text-gray-500 text-sm mb-2">
+                  Coral stone pendant with gold plating
+                </p>
+                <div class="flex items-center justify-between">
+                  <span class="text-primary font-bold"> $129.00 </span>
+                  <button
+                    class="bg-primary/10 hover:bg-primary/20 text-primary p-2 rounded-full transition-custom"
+                  >
+                    <i class="fas fa-shopping-cart"> </i>
+                  </button>
+                </div>
+              </div>
+              <!-- Jewelry Item 3 -->
+              <div class="group">
+                <div class="relative overflow-hidden rounded-lg mb-4">
+                  <img
+                    alt="Earth Element Bracelet"
+                    class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105"
+                    src="https://design.gemcoder.com/staticResource/echoAiSystemImages/bf665e7fb23e1bfbd5e224321c601225.png"
+                  />
+                  <div
+                    class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-custom flex items-center justify-center opacity-0 group-hover:opacity-100"
+                  >
+                    <button
+                      class="bg-white text-primary rounded-full p-3 transform translate-y-4 group-hover:translate-y-0 transition-transform"
+                    >
+                      <i class="fas fa-eye"> </i>
+                    </button>
+                  </div>
+                  <div class="absolute top-3 left-3">
+                    <span
+                      class="bg-earth/90 text-white text-xs font-bold px-2.5 py-1 rounded"
+                    >
+                      Earth
+                    </span>
+                  </div>
+                </div>
+                <h3 class="text-lg font-medium text-dark mb-1">
+                  Terra Harmony Bracelet
+                  <i class="fas fa-mountain text-earth text-sm ml-1"> </i>
+                </h3>
+                <p class="text-gray-500 text-sm mb-2">
+                  Jasper stone bracelet with gold accents
+                </p>
+                <div class="flex items-center justify-between">
+                  <span class="text-primary font-bold"> $75.00 </span>
+                  <button
+                    class="bg-primary/10 hover:bg-primary/20 text-primary p-2 rounded-full transition-custom"
+                  >
+                    <i class="fas fa-shopping-cart"> </i>
+                  </button>
+                </div>
+              </div>
+              <!-- Jewelry Item 4 -->
+              <div class="group">
+                <div class="relative overflow-hidden rounded-lg mb-4">
+                  <img
+                    alt="Water Element Ring"
+                    class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105"
+                    src="https://design.gemcoder.com/staticResource/echoAiSystemImages/42551e27e1d1bf7c91b6a6452ad8802e.png"
+                  />
+                  <div
+                    class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-custom flex items-center justify-center opacity-0 group-hover:opacity-100"
+                  >
+                    <button
+                      class="bg-white text-primary rounded-full p-3 transform translate-y-4 group-hover:translate-y-0 transition-transform"
+                    >
+                      <i class="fas fa-eye"> </i>
+                    </button>
+                  </div>
+                  <div class="absolute top-3 left-3">
+                    <span
+                      class="bg-water/90 text-white text-xs font-bold px-2.5 py-1 rounded"
+                    >
+                      Water
+                    </span>
+                  </div>
+                </div>
+                <h3 class="text-lg font-medium text-dark mb-1">
+                  Ocean Wave Ring
+                  <i class="fas fa-tint text-water text-sm ml-1"> </i>
+                </h3>
+                <p class="text-gray-500 text-sm mb-2">
+                  Blue topaz ring with wave-inspired design
+                </p>
+                <div class="flex items-center justify-between">
+                  <span class="text-primary font-bold"> $149.00 </span>
+                  <button
+                    class="bg-primary/10 hover:bg-primary/20 text-primary p-2 rounded-full transition-custom"
+                  >
+                    <i class="fas fa-shopping-cart"> </i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Testimonials Section -->
+        <section class="py-20 bg-neutral/30">
+          <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+              <h2
+                class="text-[clamp(1.5rem,3vw,2.5rem)] font-serif font-bold text-dark mb-4"
+              >
+                What Our Users Say
+              </h2>
+              <p class="text-lg text-gray-600">
+                Discover how Destiny Elements has helped people find balance and
+                harmony in their lives
+              </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <!-- Testimonial 1 -->
+              <div
+                class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-custom"
+              >
+                <div class="flex items-center mb-4">
+                  <img
+                    alt="User"
+                    class="w-12 h-12 rounded-full object-cover"
+                    src="https://design.gemcoder.com/staticResource/echoAiSystemImages/7c0d11bc4b4c0f82311eaf680b5ca640.png"
+                  />
+                  <div class="ml-4">
+                    <h4 class="font-medium text-dark">Jennifer L.</h4>
+                    <div class="flex text-yellow-400 text-xs">
+                      <i class="fas fa-star"> </i>
+                      <i class="fas fa-star"> </i>
+                      <i class="fas fa-star"> </i>
+                      <i class="fas fa-star"> </i>
+                      <i class="fas fa-star"> </i>
+                    </div>
+                  </div>
+                </div>
+                <p class="text-gray-600 mb-4">
+                  "The BaZi calculation gave me incredible insights into my
+                  personality and life path. The jewelry recommendations were
+                  spot on - I've been wearing my wood element bracelet daily!"
+                </p>
+                <div class="text-sm text-gray-500">Member for 1 year</div>
+              </div>
+              <!-- Testimonial 2 -->
+              <div
+                class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-custom"
+              >
+                <div class="flex items-center mb-4">
+                  <img
+                    alt="User"
+                    class="w-12 h-12 rounded-full object-cover"
+                    src="https://design.gemcoder.com/staticResource/echoAiSystemImages/88a9e5c4223f1b5ea1024b2e1db272ba.png"
+                  />
+                  <div class="ml-4">
+                    <h4 class="font-medium text-dark">Michael T.</h4>
+                    <div class="flex text-yellow-400 text-xs">
+                      <i class="fas fa-star"> </i>
+                      <i class="fas fa-star"> </i>
+                      <i class="fas fa-star"> </i>
+                      <i class="fas fa-star"> </i>
+                      <i class="fas fa-star-half-alt"> </i>
+                    </div>
+                  </div>
+                </div>
+                <p class="text-gray-600 mb-4">
+                  "I was skeptical at first, but the consultation with Master
+                  Chen helped me understand my career challenges. The elemental
+                  analysis provided clarity I couldn't find elsewhere."
+                </p>
+                <div class="text-sm text-gray-500">Member for 6 months</div>
+              </div>
+              <!-- Testimonial 3 -->
+              <div
+                class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-custom"
+              >
+                <div class="flex items-center mb-4">
+                  <img
+                    alt="User"
+                    class="w-12 h-12 rounded-full object-cover"
+                    src="https://design.gemcoder.com/staticResource/echoAiSystemImages/eb3299897393579499b48aefc27717e9.png"
+                  />
+                  <div class="ml-4">
+                    <h4 class="font-medium text-dark">Sophia K.</h4>
+                    <div class="flex text-yellow-400 text-xs">
+                      <i class="fas fa-star"> </i>
+                      <i class="fas fa-star"> </i>
+                      <i class="fas fa-star"> </i>
+                      <i class="fas fa-star"> </i>
+                      <i class="fas fa-star"> </i>
+                    </div>
+                  </div>
+                </div>
+                <p class="text-gray-600 mb-4">
+                  "The blog articles are fascinating and educational. I've
+                  learned so much about the five elements and how to incorporate
+                  them into my daily life for better balance."
+                </p>
+                <div class="text-sm text-gray-500">Member for 3 months</div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Blog Section -->
+        <section class="py-20 bg-white">
+          <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+              class="flex flex-col md:flex-row md:items-end justify-between mb-12"
+            >
+              <div>
+                <h2
+                  class="text-[clamp(1.5rem,3vw,2.5rem)] font-serif font-bold text-dark mb-4"
+                >
+                  Elemental Insights
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl">
+                  Explore our blog for articles on BaZi, five elements, and how
+                  to balance your energies in daily life.
+                </p>
+              </div>
+              <div class="mt-6 md:mt-0">
+                <a
+                  class="inline-flex items-center text-primary font-medium hover:text-primary/80 transition-custom"
+                  href="javascript:void(0);"
+                >
+                  View All Articles
+                  <i class="fas fa-arrow-right ml-2 text-sm"> </i>
+                </a>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <!-- Blog Post 1 -->
+              <article class="group">
+                <div class="relative overflow-hidden rounded-lg mb-4">
+                  <img
+                    alt="Wood Element"
+                    class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105"
+                    src="https://design.gemcoder.com/staticResource/echoAiSystemImages/9448eaff828c01c56896fa8759106152.png"
+                  />
+                  <div class="absolute top-3 left-3">
+                    <span
+                      class="bg-wood/90 text-white text-xs font-bold px-2.5 py-1 rounded"
+                    >
+                      Wood Element
+                    </span>
+                  </div>
+                </div>
+                <h3
+                  class="text-xl font-bold text-dark mb-2 group-hover:text-primary transition-custom"
+                >
+                  <i class="fas fa-seedling text-wood mr-2"> </i>
+                  Understanding the Wood Element: Growth and Vitality
+                </h3>
+                <p class="text-gray-600 mb-4 line-clamp-3">
+                  Explore how the wood element influences personality traits,
+                  health, and life circumstances. Learn to recognize wood energy
+                  in yourself and others.
+                </p>
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center text-sm text-gray-500">
+                    <i class="far fa-calendar-alt mr-2"> </i>
+                    <span> June 15, 2023 </span>
+                  </div>
+                  <a
+                    class="text-primary font-medium text-sm hover:underline"
+                    href="javascript:void(0);"
+                  >
+                    Read More
+                  </a>
+                </div>
+              </article>
+              <!-- Blog Post 2 -->
+              <article class="group">
+                <div class="relative overflow-hidden rounded-lg mb-4">
+                  <img
+                    alt="Feng Shui"
+                    class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105"
+                    src="https://design.gemcoder.com/staticResource/echoAiSystemImages/50ca74a90079edaa5058fe2b1f2ac428.png"
+                  />
+                  <div class="absolute top-3 left-3">
+                    <span
+                      class="bg-primary/90 text-white text-xs font-bold px-2.5 py-1 rounded"
+                    >
+                      Feng Shui
+                    </span>
+                  </div>
+                </div>
+                <h3
+                  class="text-xl font-bold text-dark mb-2 group-hover:text-primary transition-custom"
+                >
+                  <i class="fas fa-home text-earth mr-2"> </i>
+                  Balancing Elements in Your Home: Simple Feng Shui Tips
+                </h3>
+                <p class="text-gray-600 mb-4 line-clamp-3">
+                  Practical advice for creating a harmonious living environment
+                  by balancing the five elements in your home decor and layout.
+                </p>
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center text-sm text-gray-500">
+                    <i class="far fa-calendar-alt mr-2"> </i>
+                    <span> May 28, 2023 </span>
+                  </div>
+                  <a
+                    class="text-primary font-medium text-sm hover:underline"
+                    href="javascript:void(0);"
+                  >
+                    Read More
+                  </a>
+                </div>
+              </article>
+              <!-- Blog Post 3 -->
+              <article class="group">
+                <div class="relative overflow-hidden rounded-lg mb-4">
+                  <img
+                    alt="Compatibility"
+                    class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105"
+                    src="https://design.gemcoder.com/staticResource/echoAiSystemImages/7af7287c8531fb03b9e91d38f712f02f.png"
+                  />
+                  <div class="absolute top-3 left-3">
+                    <span
+                      class="bg-water/90 text-white text-xs font-bold px-2.5 py-1 rounded"
+                    >
+                      Compatibility
+                    </span>
+                  </div>
+                </div>
+                <h3
+                  class="text-xl font-bold text-dark mb-2 group-hover:text-primary transition-custom"
+                >
+                  <i class="fas fa-heart text-fire mr-2"> </i>
+                  Elemental Compatibility: Relationships and Harmony
+                </h3>
+                <p class="text-gray-600 mb-4 line-clamp-3">
+                  How elemental energies influence relationships. Discover which
+                  elements naturally harmonize and how to balance challenging
+                  combinations.
+                </p>
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center text-sm text-gray-500">
+                    <i class="far fa-calendar-alt mr-2"> </i>
+                    <span> May 10, 2023 </span>
+                  </div>
+                  <a
+                    class="text-primary font-medium text-sm hover:underline"
+                    href="javascript:void(0);"
+                  >
+                    Read More
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+        <!-- Consultation Section -->
+        <section class="py-20 bg-primary/5">
+          <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden">
+              <div class="grid grid-cols-1 lg:grid-cols-2">
+                <div class="p-8 lg:p-12 flex flex-col justify-center">
+                  <h2
+                    class="text-[clamp(1.5rem,3vw,2.5rem)] font-serif font-bold text-dark mb-4"
+                  >
+                    Personalized BaZi Consultation
+                  </h2>
+                  <p class="text-lg text-gray-600 mb-6">
+                    Connect with our certified BaZi consultants for in-depth
+                    analysis and guidance based on your unique chart.
+                  </p>
+                  <ul class="space-y-4 mb-8">
+                    <li class="flex items-start">
+                      <div
+                        class="flex-shrink-0 w-6 h-6 bg-primary/10 rounded-full flex items-center justify-center mt-0.5"
+                      >
+                        <i class="fas fa-check text-primary text-sm"> </i>
+                      </div>
+                      <div class="ml-3">
+                        <span class="text-dark font-medium">
+                          60-minute private session
+                        </span>
+                      </div>
+                    </li>
+                    <li class="flex items-start">
+                      <div
+                        class="flex-shrink-0 w-6 h-6 bg-primary/10 rounded-full flex items-center justify-center mt-0.5"
+                      >
+                        <i class="fas fa-check text-primary text-sm"> </i>
+                      </div>
+                      <div class="ml-3">
+                        <span class="text-dark font-medium">
+                          Comprehensive BaZi chart analysis
+                        </span>
+                      </div>
+                    </li>
+                    <li class="flex items-start">
+                      <div
+                        class="flex-shrink-0 w-6 h-6 bg-primary/10 rounded-full flex items-center justify-center mt-0.5"
+                      >
+                        <i class="fas fa-check text-primary text-sm"> </i>
+                      </div>
+                      <div class="ml-3">
+                        <span class="text-dark font-medium">
+                          Personalized recommendations for balance
+                        </span>
+                      </div>
+                    </li>
+                    <li class="flex items-start">
+                      <div
+                        class="flex-shrink-0 w-6 h-6 bg-primary/10 rounded-full flex items-center justify-center mt-0.5"
+                      >
+                        <i class="fas fa-check text-primary text-sm"> </i>
+                      </div>
+                      <div class="ml-3">
+                        <span class="text-dark font-medium">
+                          Follow-up Q&A via email
+                        </span>
+                      </div>
+                    </li>
+                  </ul>
+                  <div
+                    class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4"
+                  >
+                    <a
+                      class="inline-flex items-center justify-center px-6 py-3 bg-primary text-white rounded-md hover:bg-primary/90 transition-custom shadow-sm text-lg font-medium"
+                      href="javascript:void(0);"
+                    >
+                      Book Consultation
+                    </a>
+                    <a
+                      class="inline-flex items-center justify-center px-6 py-3 border border-primary text-primary rounded-md hover:bg-primary/5 transition-custom text-lg font-medium"
+                      href="javascript:void(0);"
+                    >
+                      Meet Our Consultants
+                    </a>
+                  </div>
+                </div>
+                <div class="relative hidden lg:block">
+                  <img
+                    alt="BaZi Consultation"
+                    class="absolute inset-0 w-full h-full object-cover"
+                    src="https://design.gemcoder.com/staticResource/echoAiSystemImages/016a31b074e6bf0eb012879c185fd10f.png"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-r from-black/50 to-transparent"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Newsletter Section -->
+        <section class="py-20 bg-white">
+          <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center">
+              <h2
+                class="text-[clamp(1.5rem,3vw,2.5rem)] font-serif font-bold text-dark mb-4"
+              >
+                Join Our Elemental Community
+              </h2>
+              <p class="text-lg text-gray-600 mb-8">
+                Subscribe to our newsletter for monthly insights, special
+                offers, and tips for balancing your elemental energies.
+              </p>
+              <form class="flex flex-col sm:flex-row gap-3 max-w-lg mx-auto">
+                <input
+                  class="flex-grow px-4 py-3 border border-gray-300 rounded-md focus:ring-primary focus:border-primary transition-custom"
+                  placeholder="Your email address"
+                  type="email"
+                />
+                <button
+                  class="px-6 py-3 bg-primary text-white rounded-md hover:bg-primary/90 transition-custom shadow-sm font-medium whitespace-nowrap"
+                  type="submit"
+                >
+                  Subscribe Now
+                </button>
+              </form>
+              <p class="text-xs text-gray-500 mt-4">
+                We respect your privacy. Unsubscribe at any time.
+              </p>
+              <div class="mt-12 flex justify-center space-x-6">
+                <a
+                  class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-custom"
+                  href="javascript:void(0);"
+                >
+                  <i class="fab fa-facebook-f"> </i>
+                </a>
+                <a
+                  class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-custom"
+                  href="javascript:void(0);"
+                >
+                  <i class="fab fa-instagram"> </i>
+                </a>
+                <a
+                  class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-custom"
+                  href="javascript:void(0);"
+                >
+                  <i class="fab fa-twitter"> </i>
+                </a>
+                <a
+                  class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-custom"
+                  href="javascript:void(0);"
+                >
+                  <i class="fab fa-pinterest-p"> </i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Footer -->
+        <footer class="bg-dark text-white pt-16 pb-8">
+          <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12"
+            >
+              <div class="lg:col-span-2">
+                <a class="flex items-center mb-4" href="javascript:void(0);">
+                  <i class="fas fa-leaf text-secondary text-2xl mr-2"> </i>
+                  <span class="text-xl font-serif font-bold text-white">
+                    Destiny Elements
+                  </span>
+                </a>
+                <p class="text-gray-400 mb-6 max-w-md">
+                  Discover the ancient wisdom of BaZi and five elements to find
+                  balance, harmony, and purpose in your life journey.
+                </p>
+                <div class="flex space-x-4">
+                  <a
+                    class="text-gray-400 hover:text-secondary transition-custom flex items-center"
+                    href="javascript:void(0);"
+                  >
+                    <i class="fas fa-home w-5 mr-2"> </i>
+                    Home
+                    <i class="fab fa-facebook-f"> </i>
+                  </a>
+                  <a
+                    class="text-gray-400 hover:text-secondary transition-custom flex items-center"
+                    href="javascript:void(0);"
+                  >
+                    <i class="fas fa-calculator w-5 mr-2"> </i>
+                    BaZi Calculator
+                    <i class="fab fa-instagram"> </i>
+                  </a>
+                  <a
+                    class="text-gray-400 hover:text-secondary transition-custom flex items-center"
+                    href="javascript:void(0);"
+                  >
+                    <i class="fas fa-gem w-5 mr-2"> </i>
+                    Jewelry Collection
+                    <i class="fab fa-twitter"> </i>
+                  </a>
+                  <a
+                    class="text-gray-400 hover:text-secondary transition-custom flex items-center"
+                    href="javascript:void(0);"
+                  >
+                    <i class="fas fa-book w-5 mr-2"> </i>
+                    Blog
+                    <i class="fab fa-pinterest-p"> </i>
+                  </a>
+                </div>
+              </div>
+              <div>
+                <h4 class="text-lg font-medium mb-4">Quick Links</h4>
+                <ul class="space-y-2">
+                  <li>
+                    <a
+                      class="text-gray-400 hover:text-secondary transition-custom flex items-center"
+                      href="javascript:void(0);"
+                    >
+                      <i class="fas fa-comments w-5 mr-2"> </i>
+                      Consultation Home
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="text-gray-400 hover:text-secondary transition-custom flex items-center"
+                      href="javascript:void(0);"
+                    >
+                      <i class="fas fa-question-circle w-5 mr-2"> </i>
+                      FAQs BaZi Calculator
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="text-gray-400 hover:text-secondary transition-custom flex items-center"
+                      href="javascript:void(0);"
+                    >
+                      <i class="fas fa-envelope w-5 mr-2"> </i>
+                      Contact Us Jewelry Collection
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="text-gray-400 hover:text-secondary transition-custom flex items-center"
+                      href="javascript:void(0);"
+                    >
+                      <i class="fas fa-truck w-5 mr-2"> </i>
+                      Shipping & Returns Blog
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="text-gray-400 hover:text-secondary transition-custom flex items-center"
+                      href="javascript:void(0);"
+                    >
+                      <i class="fas fa-shield-alt w-5 mr-2"> </i>
+                      Privacy Policy Consultation
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="text-lg font-medium mb-4">Support</h4>
+                <ul class="space-y-2">
+                  <li>
+                    <a
+                      class="text-gray-400 hover:text-secondary transition-custom flex items-center"
+                      href="javascript:void(0);"
+                    >
+                      <i class="fas fa-gavel w-5 mr-2"> </i>
+                      Terms of Service FAQs
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="text-gray-400 hover:text-secondary transition-custom"
+                      href="javascript:void(0);"
+                    >
+                      Contact Us
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="text-gray-400 hover:text-secondary transition-custom"
+                      href="javascript:void(0);"
+                    >
+                      Shipping & Returns
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="text-gray-400 hover:text-secondary transition-custom"
+                      href="javascript:void(0);"
+                    >
+                      Privacy Policy
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="text-gray-400 hover:text-secondary transition-custom"
+                      href="javascript:void(0);"
+                    >
+                      Terms of Service
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="text-lg font-medium mb-4">Contact</h4>
+                <ul class="space-y-2">
+                  <li class="flex items-start">
+                    <i class="fas fa-map-marker-alt text-secondary mt-1 mr-2">
+                    </i>
+                    <span class="text-gray-400">
+                      123 Harmony Street, San Francisco, CA 94107
+                    </span>
+                  </li>
+                  <li class="flex items-center">
+                    <i class="fas fa-envelope text-secondary mr-2"> </i>
+                    <a
+                      class="text-gray-400 hover:text-secondary transition-custom"
+                      href="mailto:info@destinyelements.com"
+                    >
+                      info@destinyelements.com
+                    </a>
+                  </li>
+                  <li class="flex items-center">
+                    <i class="fas fa-phone text-secondary mr-2"> </i>
+                    <a
+                      class="text-gray-400 hover:text-secondary transition-custom"
+                      href="tel:+11234567890"
+                    >
+                      +1 (123) 456-7890
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8">
+              <div
+                class="flex flex-col md:flex-row justify-between items-center"
+              >
+                <div class="text-gray-500 text-sm mb-4 md:mb-0">
+                  © 2023 Destiny Elements. All rights reserved.
+                </div>
+                <div class="flex space-x-6">
+                  <a
+                    class="text-gray-500 hover:text-gray-400 text-sm"
+                    href="javascript:void(0);"
+                  >
+                    Privacy Policy
+                  </a>
+                  <a
+                    class="text-gray-500 hover:text-gray-400 text-sm"
+                    href="javascript:void(0);"
+                  >
+                    Terms of Service
+                  </a>
+                  <a
+                    class="text-gray-500 hover:text-gray-400 text-sm"
+                    href="javascript:void(0);"
+                  >
+                    Cookie Policy
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </footer>
+        <!-- Share Modal -->
+        <div
+          class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden items-center justify-center"
+          id="share-modal"
+        >
+          <div
+            class="bg-white rounded-xl p-8 max-w-md w-full mx-4 transform transition-all"
+          >
+            <div class="flex justify-between items-center mb-6">
+              <h3 class="text-xl font-bold text-dark">
+                Share Destiny Elements
+              </h3>
+              <button
+                class="text-gray-400 hover:text-gray-600"
+                id="close-share-modal"
+              >
+                <i class="fas fa-times text-xl"> </i>
+              </button>
+            </div>
+            <p class="text-gray-600 mb-6">
+              Share our BaZi calculator with friends and family who might be
+              interested in discovering their elemental destiny.
+            </p>
+            <div class="grid grid-cols-4 gap-4 mb-8">
+              <a
+                class="flex flex-col items-center justify-center p-4 bg-[#1877F2]/10 text-[#1877F2] rounded-lg hover:bg-[#1877F2]/20 transition-colors"
+                href="javascript:void(0);"
+              >
+                <i class="fab fa-facebook-f text-2xl mb-2"> </i>
+                <span class="text-sm"> Facebook </span>
+              </a>
+              <a
+                class="flex flex-col items-center justify-center p-4 bg-[#1DA1F2]/10 text-[#1DA1F2] rounded-lg hover:bg-[#1DA1F2]/20 transition-colors"
+                href="javascript:void(0);"
+              >
+                <i class="fab fa-twitter text-2xl mb-2"> </i>
+                <span class="text-sm"> Twitter </span>
+              </a>
+              <a
+                class="flex flex-col items-center justify-center p-4 bg-[#E4405F]/10 text-[#E4405F] rounded-lg hover:bg-[#E4405F]/20 transition-colors"
+                href="javascript:void(0);"
+              >
+                <i class="fab fa-instagram text-2xl mb-2"> </i>
+                <span class="text-sm"> Instagram </span>
+              </a>
+              <a
+                class="flex flex-col items-center justify-center p-4 bg-[#25D366]/10 text-[#25D366] rounded-lg hover:bg-[#25D366]/20 transition-colors"
+                href="javascript:void(0);"
+              >
+                <i class="fab fa-whatsapp text-2xl mb-2"> </i>
+                <span class="text-sm"> WhatsApp </span>
+              </a>
+            </div>
+            <div class="relative">
+              <input
+                class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-primary focus:border-primary transition-custom"
+                id="share-link"
+                readonly
+                type="text"
+                value="https://destinyelements.com"
+              />
+              <button
+                class="absolute right-2 top-2 bg-primary text-white px-3 py-1 rounded-md text-sm hover:bg-primary/90 transition-colors"
+                id="copy-link"
+              >
+                Copy Link
+              </button>
+            </div>
+            <div
+              class="hidden mt-2 text-green-500 text-sm flex items-center"
+              id="copy-success"
+            >
+              <i class="fas fa-check mr-1"> </i>
+              Link copied to clipboard!
+            </div>
+          </div>
+        </div>
+        <!-- JavaScript -->
+        <script>
+          // Mobile Menu Toggle
+          document.addEventListener('DOMContentLoaded', function () {
+            // Share Modal Functionality
+            var shareButton = document.getElementById('share-button');
+            var shareModal = document.getElementById('share-modal');
+            var closeShareModal = document.getElementById('close-share-modal');
+            var copyLink = document.getElementById('copy-link');
+            var shareLink = document.getElementById('share-link');
+            var copySuccess = document.getElementById('copy-success');
+            shareButton.addEventListener('click', function () {
+              shareModal.classList.remove('hidden');
+              shareModal.classList.add('flex');
+            });
+            function closeModal() {
+              shareModal.classList.add('hidden');
+              shareModal.classList.remove('flex');
+            }
+            closeShareModal.addEventListener('click', closeModal);
+
+            // Close modal when clicking outside
+            shareModal.addEventListener('click', function (e) {
+              if (e.target === shareModal) {
+                closeModal();
+              }
+            });
+
+            // Copy link functionality
+            copyLink.addEventListener('click', function () {
+              shareLink.select();
+              document.execCommand('copy');
+              copySuccess.classList.remove('hidden');
+              setTimeout(function () {
+                copySuccess.classList.add('hidden');
+              }, 2000);
+            });
+
+            // Mobile Menu Toggle
+            var mobileMenuButton = document.getElementById('mobile-menu-button');
+            var mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', function () {
+              mobileMenu.classList.toggle('hidden');
+            });
+
+            // Close mobile menu when clicking on a link
+            var mobileMenuLinks = mobileMenu.querySelectorAll('a');
+            mobileMenuLinks.forEach(function (link) {
+              link.addEventListener('click', function () {
+                mobileMenu.classList.add('hidden');
+              });
+            });
+
+            // Header scroll effect
+            var header = document.querySelector('header');
+            var lastScrollY = window.scrollY;
+            window.addEventListener('scroll', function () {
+              if (window.scrollY > 50) {
+                header.classList.add('shadow-md');
+                header.classList.remove('shadow-sm');
+              } else {
+                header.classList.remove('shadow-md');
+                header.classList.add('shadow-sm');
+              }
+              lastScrollY = window.scrollY;
+            });
+
+            // Form submission handling
+            var baziForm = document.getElementById('bazi-calculator-form');
+            if (baziForm) {
+              baziForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+
+                // Simple validation
+                var name = document.getElementById('full-name').value;
+                var birthDate = document.getElementById('birth-date').value;
+                var birthTime = document.getElementById('birth-time').value;
+                if (!name || !birthDate || !birthTime) {
+                  alert('Please fill in all required fields');
+                  return;
+                }
+
+                // In a real application, this would submit to a server
+                alert('Thank you! Your BaZi chart is being generated.');
+                baziForm.reset();
+              });
+            }
+
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+              anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                var targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                var targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                  window.scrollTo({
+                    top: targetElement.offsetTop - 80,
+                    behavior: 'smooth'
+                  });
+                }
+              });
+            });
+          });
+        </script>
+      </div>
+    </section>
+  </body>
+</html>
